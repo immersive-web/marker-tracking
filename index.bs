@@ -175,9 +175,9 @@ In order to <dfn export>set up marker tracking</dfn> for a {{XRSystem/requestSes
 
 1. Set |session|'s [=list of tracked markers=] to an empty list.
 
-1. Set |session|'s [=marker tracking active state=] to `true`.
-
 1. If `marker-tracking` is not contained in |session|'s [=set of granted features=], abort these steps.
+
+1. Set |session|'s [=marker tracking active state=] to `true`.
 
 1. Initialise any XR device or user agent resources required to detect, decode and track supported markers.
 
