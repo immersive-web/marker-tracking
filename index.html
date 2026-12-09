@@ -8,7 +8,7 @@
   <meta content="Bikeshed version e0b165ae4, updated Mon Nov 2 15:16:49 2026 -0800" name="generator">
   <link href="https://immersive-web.github.io/marker-tracking/" rel="canonical">
   <link href="https://www.w3.org/2008/site/images/favicon.ico" rel="icon">
-  <meta content="01e73ccd30618589d9069858bfb011566ba8b20f" name="revision">
+  <meta content="9cedb0d57adba1b545057f8fd729ae0250436a90" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>/* Boilerplate: style-autolinks */
@@ -738,7 +738,7 @@ c-[il] { color: #000000 } /* Literal.Number.Integer.Long */
 </p>
    <h1 class="no-ref p-name" id="title">WebXR Marker Tracking Module</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#CG-DRAFT">Draft Community Group Report</a>,
-    <time class="dt-updated" datetime="2026-11-16">16 November 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-09">9 December 2026</time></p>
    <details open>
     <summary>More details about this document</summary>
     <div data-fill-with="spec-metadata">
@@ -947,9 +947,9 @@ If a marker stops being tracked and is later detected again, the user agent may 
     <li data-md>
      <p>Set <var>session</var>’s <a data-link-type="dfn" href="#list-of-tracked-markers" id="ref-for-list-of-tracked-markers">list of tracked markers</a> to an empty list.</p>
     <li data-md>
-     <p>Set <var>session</var>’s <a data-link-type="dfn" href="#marker-tracking-active-state" id="ref-for-marker-tracking-active-state">marker tracking active state</a> to `true`.</p>
-    <li data-md>
      <p>If `marker-tracking` is not contained in <var>session</var>’s <a data-link-type="dfn" href="https://immersive-web.github.io/webxr/#xrsession-set-of-granted-features" id="ref-for-xrsession-set-of-granted-features">set of granted features</a>, abort these steps.</p>
+    <li data-md>
+     <p>Set <var>session</var>’s <a data-link-type="dfn" href="#marker-tracking-active-state" id="ref-for-marker-tracking-active-state">marker tracking active state</a> to `true`.</p>
     <li data-md>
      <p>Initialise any XR device or user agent resources required to detect, decode and track supported markers.</p>
     <li data-md>
